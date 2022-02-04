@@ -1,4 +1,4 @@
-#Thursday Feb 04, 2022
+# Thursday Feb 04, 2022
 
 On Thursday, Feb 04, 2022, I removed the back end code which was written in Django. And updated the Go code, which is our new stack. I have written code for the getBooks API with a sample list of data.
 
