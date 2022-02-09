@@ -1,6 +1,10 @@
-# Thursday Feb 04, 2022
+# Saturday Feb 06, 2022
 
-On Thursday, Feb 04, 2022, I removed the back end code which was written in Django. And updated the Go code, which is our new stack. I have written code for the getBooks API with a sample list of data.
+On Saturday, Feb 04, 2022, I have written code for the newEvent API which have a fuction named newBook and creates a new event.
+
+# Thursday Feb 03, 2022
+
+On Thursday, Feb 03, 2022, I removed the back end code which was written in Django. And updated the Go code, which is our new stack. I have written code for the getEvents API with a sample list of data.
 
 # Friday, Jan 21, 2022
 
