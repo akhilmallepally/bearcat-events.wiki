@@ -1,3 +1,16 @@
+# Monday March 14, 2022
+
+On Monday, March 14, 2022, added docker build to readme file. worked on Auth0 for Golang app and tried hosting onto Heroku but couldn't. We are thinking of an alternative to host on Netlify.
+
+# Sunday March 6, 2022
+
+On Friday, March 6, 2022, As we are facing trouble with hosting the golang app onto heroku we made the backend in Django and replaced it and Dockerized the django backend and added the docker hub link on ReadMe file.
+
+# Wednesday March 2, 2022
+
+On Friday, March 2, 2022, I've added codacy and codeQL badges to ReadMe file.
+
+
 # Monday Feb 28, 2022
 
 On Monday, Feb 28, 2022, Worked on issues related to backend while hosting on to heroku site.
