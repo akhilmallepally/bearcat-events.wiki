@@ -1,6 +1,6 @@
 # Monday March 14, 2022
 
-On Monday, March 14, 2022, added docker build to readme file. worked on Auth0 for Golang app and tried hosting onto Heroku but couldn't. We are thinking of an alternative to host on Netlify.
+On Monday, March 14, 2022, added docker build to readme file. worked on Auth0 for Golang app and tried hosting onto Heroku but couldn't. We are thinking of an alternative approach.
 
 # Sunday March 6, 2022
 
