@@ -6,8 +6,18 @@ I have discussed with my teammate about what to include in the ReadMe and to cle
 Gone through some backend code from Django and decided  to change the stack to Golang.
 
 # Saturday, February 05, 2022: #
-Helped my teammate to write code for newEvent API and created a new event.
+Helped my teammate to write code for new Event API and created a new event.
+
+# Thursday, February 17, 2022: #
+Updated all routes to the backend.
+
+# Saturday, March 05, 2022: #
+Faced problems when hosting the golang application into Heroku.
+
+# Sunday, February 27, 2022: #
+Discussed on several issues that we get when moving forward with this stacks.
+
 
  # Wednesday, March 2, 2022: #
-discussed about working badge from Codacy, Snyk, and Sonar that provides useful information and added that to the ReadMe.
+Discussed about working badge from Codacy, Snyk, and Sonar that provides useful information and added that to the ReadMe.
 
