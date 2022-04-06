@@ -11,11 +11,11 @@ Helped my teammate to write code for new Event API and created a new event.
 # Thursday, February 17, 2022: #
 Updated all routes to the backend.
 
-# Saturday, March 05, 2022: #
-Faced problems when hosting the golang application into Heroku.
-
 # Sunday, February 27, 2022: #
 Discussed on several issues that we get when moving forward with this stacks.
+
+# Saturday, March 05, 2022: #
+Faced problems when hosting the golang application into Heroku.
 
 
  # Wednesday, March 2, 2022: #
