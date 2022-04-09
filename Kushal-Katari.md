@@ -27,3 +27,12 @@ Updated Swagger and Codacy in the README
 # Thursday, April 07, 2022: #
 Updated Team Members, Documentation and User Guide in the README
 
+# Friday, April 08, 2022: #
+Updated Backend code, Unit Testing and Test Coverage in the README
+
+
+# Friday, April 08, 2022: #
+Updated all the links to the repo.
+
+# Friday, April 08, 2022: #
+Updated presentation slides to the README
