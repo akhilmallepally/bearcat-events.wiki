@@ -24,3 +24,6 @@ Faced problems when hosting the golang application into Heroku.
 # Thursday, April 07, 2022: #
 Updated Swagger and Codacy in the README
 
+# Thursday, April 07, 2022: #
+Updated Team Members, Documentation and User Guide in the README
+
