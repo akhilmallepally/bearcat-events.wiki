@@ -21,3 +21,6 @@ Discussed about working badge from Codacy, Snyk, and Sonar that provides useful 
 # Saturday, March 05, 2022: #
 Faced problems when hosting the golang application into Heroku.
 
+# Thursday, April 07, 2022: #
+Updated Swagger and Codacy in the README
+
